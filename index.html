@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="gallery">
+    <div class="card">
+      <img src="images.1/nature1.jpg" alt="Nature" />
+      <div class="overlay">
+        <h3>Nature View</h3>
+        <p>Peaceful landscape with mountains.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="images.1/forest1.jpg" alt="Forest" />
+      <div class="overlay">
+        <h3>Forest</h3>
+        <p>Misty trees in deep woods.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="images.1/city1.jpeg" alt="City" />
+      <div class="overlay">
+        <h3>City Life</h3>
+        <p>Modern urban skyline at night.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="images.1/beach1.webp" alt="Beach" />
+      <div class="overlay">
+        <h3>Beach</h3>
+        <p>Relaxing waves and golden sand.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="images.1/photo1.webp" alt="Abstract" />
+      <div class="overlay">
+        <h3>Abstract Lights</h3>
+        <p>Creative long exposure photography.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="images.1/mountain1.jpeg" alt="Mountains" />
+      <div class="overlay">
+        <h3>Mountains</h3>
+        <p>Snow covered peaks in sunlight.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="imageModal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="fullImage" />
+    <div id="caption"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
